@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaivarshan | Frontend Developer & Full Stack Engineering Student</title>
+    <meta name="description" content="Portfolio of Jaivarshan, a Frontend Developer & Computer Science (IoT) student. Premium, minimal, and user-focused web experiences.">
+    
+    <!-- Typography -->
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Styling -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Lenis Smooth Scroll -->
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.36/dist/lenis.min.js"></script>
+</head>
+<body>
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress" class="scroll-progress"></div>
+
+    <!-- Custom Spotlight Cursor Glow -->
+    <div id="cursor-glow" class="cursor-glow"></div>
+
+    <!-- Background Effects -->
+    <div class="bg-grid"></div>
+    <div class="noise-overlay"></div>
+    <div id="particles-container" class="particles-container"></div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo-link" aria-label="Home">
+                <div class="logo-box">
+                    <span class="logo-text">JV</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <i data-lucide="moon" class="theme-icon-dark"></i>
+                    <i data-lucide="sun" class="theme-icon-light"></i>
+                </button>
+                <a href="#" class="btn btn-secondary resume-btn">
+                    <span>Resume</span>
+                    <i data-lucide="download"></i>
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-spotlight" id="hero-spotlight"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge animate-fade-up">
+                        <span class="badge-dot"></span>
+                        <span class="badge-text">Available for Opportunities</span>
+                    </div>
+                    <h1 class="hero-title animate-fade-up">
+                        Hi, I'm <span class="text-accent font-satoshi">Jaivarshan</span>.
+                    </h1>
+                    <h2 class="hero-subtitle animate-fade-up">
+                        Frontend Developer &<br>
+                        Full Stack Engineering Student.
+                    </h2>
+                    <p class="hero-description animate-fade-up">
+                        I build modern web experiences that are fast, minimal, and user-focused. Specialist in creating intuitive user interfaces and scalable architecture.
+                    </p>
+                    <div class="hero-ctas animate-fade-up">
+                        <a href="#projects" class="btn btn-primary magnetic-btn">
+                            <span>View Projects</span>
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                        <a href="#" class="btn btn-secondary magnetic-btn">
+                            <span>Download Resume</span>
+                            <i data-lucide="file-text"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual animate-fade-up">
+                    <div class="visual-canvas-container">
+                        <!-- Abstract Interactive 3D/SVG Visual -->
+                        <svg class="abstract-svg" viewBox="0 0 400 400" width="100%" height="100%">
+                            <defs>
+                                <radialGradient id="glow-grad" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="#22C55E" stop-opacity="0.15" />
+                                    <stop offset="100%" stop-color="#22C55E" stop-opacity="0" />
+                                </radialGradient>
+                                <linearGradient id="line-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="var(--accent-color)" stop-opacity="0.8" />
+                                    <stop offset="100%" stop-color="var(--accent-color)" stop-opacity="0.2" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="200" cy="200" r="180" fill="url(#glow-grad)" />
+                            <!-- Clean abstract geometric wireframe sphere/cube representing IoT & Web -->
+                            <g class="rotating-g">
+                                <circle cx="200" cy="200" r="120" stroke="url(#line-grad)" stroke-width="1.5" fill="none" stroke-dasharray="5 5" />
+                                <circle cx="200" cy="200" r="80" stroke="url(#line-grad)" stroke-width="1" fill="none" />
+                                <path d="M 200 40 L 200 360 M 40 200 L 360 200" stroke="url(#line-grad)" stroke-width="0.75" stroke-dasharray="10 10" />
+                                <rect x="130" y="130" width="140" height="140" rx="20" stroke="url(#line-grad)" stroke-width="1.5" fill="none" class="pulse-rect" />
+                                <circle cx="200" cy="200" r="15" fill="var(--accent-color)" opacity="0.8" class="center-core" />
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-indicator" aria-label="Scroll Down">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">01 // PROFILE</span>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card glass-card">
+                        <div class="card-glow"></div>
+                        <p class="about-lead">
+                            I am a Computer Science (IoT) student passionate about modern web development.
+                        </p>
+                        <p class="about-text">
+                            With a strong foundation in frontend technologies like React and Angular, and backend architectures leveraging Node.js and REST APIs, I focus on building scalable, responsive, and intuitive web applications.
+                        </p>
+                        <p class="about-text">
+                            My unique background in Internet of Things (IoT) allows me to bridge the gap between physical hardware data and dynamic digital interfaces, ensuring high-performance user experiences that are clean, minimal, and user-focused.
+                        </p>
+                    </div>
+                    <div class="about-details glass-card">
+                        <div class="card-glow"></div>
+                        <h3 class="details-title">Details</h3>
+                        <ul class="details-list">
+                            <li>
+                                <span class="label">Location</span>
+                                <span class="value">Tamil Nadu, India</span>
+                            </li>
+                            <li>
+                                <span class="label">Specialty</span>
+                                <span class="value">Frontend & IoT Integration</span>
+                            </li>
+                            <li>
+                                <span class="label">Interests</span>
+                                <span class="value">UI Design, Clean Code, Performance Optimization</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">02 // JOURNEY</span>
+                    <h2 class="section-title">Experience</h2>
+                </div>
+                
+                <div class="timeline">
+                    <!-- Timeline Card 1 -->
+                    <div class="timeline-item glass-card">
+                        <div class="card-glow"></div>
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-header">
+                            <span class="timeline-date">Dec 2024 — Jan 2025</span>
+                            <h3 class="timeline-role">Angular Web Development Intern</h3>
+                            <h4 class="timeline-company text-accent">RootQuotient Technologies</h4>
+                        </div>
+                        <div class="timeline-content">
+                            <p>Developed dynamic and high-performance user interfaces. Integrated backend REST APIs for seamless data operations and managed component communication architectures.</p>
+                            <div class="timeline-highlights">
+                                <span class="highlight-tag">Angular</span>
+                                <span class="highlight-tag">REST APIs</span>
+                                <span class="highlight-tag">CRUD</span>
+                                <span class="highlight-tag">Responsive UI</span>
+                                <span class="highlight-tag">Component Architecture</span>
+                                <span class="highlight-tag">TypeScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">03 // TOOLKIT</span>
+                    <h2 class="section-title">Skills</h2>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Frontend -->
+                    <div class="skills-category glass-card">
+                        <div class="card-glow"></div>
+                        <h3 class="category-title"><i data-lucide="layout"></i> Frontend</h3>
+                        <div class="skills-pills">
+                            <span class="skill-pill">React</span>
+                            <span class="skill-pill font-semibold text-accent">Angular</span>
+                            <span class="skill-pill">HTML</span>
+                            <span class="skill-pill">CSS</span>
+                            <span class="skill-pill">JavaScript</span>
+                            <span class="skill-pill">TypeScript</span>
+                            <span class="skill-pill">Tailwind</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Backend -->
+                    <div class="skills-category glass-card">
+                        <div class="card-glow"></div>
+                        <h3 class="category-title"><i data-lucide="server"></i> Backend & DB</h3>
+                        <div class="skills-pills">
+                            <span class="skill-pill">Node.js</span>
+                            <span class="skill-pill">Express</span>
+                            <span class="skill-pill">MongoDB</span>
+                            <span class="skill-pill">SQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Programming -->
+                    <div class="skills-category glass-card">
+                        <div class="card-glow"></div>
+                        <h3 class="category-title"><i data-lucide="code-2"></i> Programming</h3>
+                        <div class="skills-pills">
+                            <span class="skill-pill">Java</span>
+                            <span class="skill-pill">C++</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools / IoT -->
+                    <div class="skills-category glass-card">
+                        <div class="card-glow"></div>
+                        <h3 class="category-title"><i data-lucide="cpu"></i> Tools & Tech</h3>
+                        <div class="skills-pills">
+                            <span class="skill-pill">Git</span>
+                            <span class="skill-pill">VS Code</span>
+                            <span class="skill-pill">REST APIs</span>
+                            <span class="skill-pill font-semibold text-accent">IoT</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">04 // CREATIONS</span>
+                    <h2 class="section-title">Projects</h2>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project Card 1: Portfolio Builder -->
+                    <div class="project-card glass-card tilt-card">
+                        <div class="card-glow"></div>
+                        <div class="project-image-wrapper">
+                            <img src="assets/portfolio_builder_preview_1782928698931.png" alt="Portfolio Builder Preview" class="project-image" loading="lazy">
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">
+                                <span>Portfolio Builder</span>
+                                <i data-lucide="arrow-up-right" class="arrow-icon"></i>
+                            </h3>
+                            <p class="project-description">A premium drag-and-drop builder enabling developers to dynamically construct, customize, and deploy portfolios with pre-built premium components.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Tailwind</span>
+                                <span class="tech-tag">Dnd Kit</span>
+                                <span class="tech-tag">Node.js</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-link" aria-label="GitHub Repository">
+                                    <i data-lucide="github"></i><span>GitHub</span>
+                                </a>
+                                <a href="#" class="btn-link" aria-label="Live Demo">
+                                    <i data-lucide="external-link"></i><span>Live Demo</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2: ChatGPT Clone -->
+                    <div class="project-card glass-card tilt-card">
+                        <div class="card-glow"></div>
+                        <div class="project-image-wrapper">
+                            <img src="assets/chatgpt_clone_preview_1782928712483.png" alt="ChatGPT Clone Preview" class="project-image" loading="lazy">
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">
+                                <span>ChatGPT Clone</span>
+                                <i data-lucide="arrow-up-right" class="arrow-icon"></i>
+                            </h3>
+                            <p class="project-description">A fully responsive chat application integrated with OpenAI API. Features historical chat logging, code syntax highlighting, and smooth markdown streaming responses.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Express</span>
+                                <span class="tech-tag">OpenAI API</span>
+                                <span class="tech-tag">Tailwind</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-link" aria-label="GitHub Repository">
+                                    <i data-lucide="github"></i><span>GitHub</span>
+                                </a>
+                                <a href="#" class="btn-link" aria-label="Live Demo">
+                                    <i data-lucide="external-link"></i><span>Live Demo</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 3: Spotify Clone -->
+                    <div class="project-card glass-card tilt-card">
+                        <div class="card-glow"></div>
+                        <div class="project-image-wrapper">
+                            <img src="assets/spotify_clone_preview_1782928724201.png" alt="Spotify Clone Preview" class="project-image" loading="lazy">
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">
+                                <span>Spotify Clone</span>
+                                <i data-lucide="arrow-up-right" class="arrow-icon"></i>
+                            </h3>
+                            <p class="project-description">A rich web audio player complete with custom playback controls, playlists, tracks search, and responsive layout styling optimized for desktop and mobile.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Web Audio API</span>
+                                <span class="tech-tag">Tailwind</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-link" aria-label="GitHub Repository">
+                                    <i data-lucide="github"></i><span>GitHub</span>
+                                </a>
+                                <a href="#" class="btn-link" aria-label="Live Demo">
+                                    <i data-lucide="external-link"></i><span>Live Demo</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">05 // EDUCATION</span>
+                    <h2 class="section-title">Education</h2>
+                </div>
+                
+                <div class="education-timeline">
+                    <div class="education-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="edu-header">
+                            <span class="edu-date">2023 – Present</span>
+                            <h3 class="edu-degree">B.E. Computer Science and Engineering (IoT)</h3>
+                            <h4 class="edu-school text-accent">Sri Krishna College of Technology</h4>
+                        </div>
+                        <p class="edu-description">Gaining core expertise in software engineering, embedded systems, networking, web technologies, and data structures while building IoT-focused solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications-section section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">06 // CREDENTIALS</span>
+                    <h2 class="section-title">Certifications</h2>
+                </div>
+                
+                <div class="certifications-grid">
+                    <div class="cert-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="cert-icon-wrapper"><i data-lucide="award"></i></div>
+                        <h3 class="cert-title">Infosys Springboard</h3>
+                    </div>
+                    <div class="cert-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="cert-icon-wrapper"><i data-lucide="award"></i></div>
+                        <h3 class="cert-title">Cisco Networking Academy</h3>
+                    </div>
+                    <div class="cert-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="cert-icon-wrapper"><i data-lucide="award"></i></div>
+                        <h3 class="cert-title">Coursera</h3>
+                    </div>
+                    <div class="cert-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="cert-icon-wrapper"><i data-lucide="award"></i></div>
+                        <h3 class="cert-title">Great Learning</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">07 // CONNECT</span>
+                    <h2 class="section-title">Contact</h2>
+                </div>
+                
+                <div class="contact-grid">
+                    <div class="contact-cta">
+                        <h3 class="contact-huge-title">Let's Build Something Together.</h3>
+                        <p class="contact-cta-desc">Have a project in mind, looking for a collaborator, or just want to connect? Reach out via any channel.</p>
+                    </div>
+                    
+                    <div class="contact-info-panel glass-card">
+                        <div class="card-glow"></div>
+                        <div class="contact-items">
+                            <a href="mailto:jaivarshan@example.com" class="contact-item magnetic-btn">
+                                <div class="icon-box"><i data-lucide="mail"></i></div>
+                                <div class="item-text">
+                                    <span class="item-label">Email</span>
+                                    <span class="item-value">jaivarshan@example.com</span>
+                                </div>
+                            </a>
+                            <a href="tel:+919876543210" class="contact-item magnetic-btn">
+                                <div class="icon-box"><i data-lucide="phone"></i></div>
+                                <div class="item-text">
+                                    <span class="item-label">Phone</span>
+                                    <span class="item-value">+91 98765 43210</span>
+                                </div>
+                            </a>
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-item magnetic-btn">
+                                <div class="icon-box"><i data-lucide="github"></i></div>
+                                <div class="item-text">
+                                    <span class="item-label">GitHub</span>
+                                    <span class="item-value">github.com/jaivarshan</span>
+                                </div>
+                            </a>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-item magnetic-btn">
+                                <div class="icon-box"><i data-lucide="linkedin"></i></div>
+                                <div class="item-text">
+                                    <span class="item-label">LinkedIn</span>
+                                    <span class="item-value">linkedin.com/in/jaivarshan</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="footer-copy">© 2026 Jaivarshan. All rights reserved.</p>
+            <p class="footer-design">Designed & Developed by <span class="text-accent font-semibold">Jaivarshan</span></p>
+        </div>
+    </footer>
+
+    <!-- Core Interactive Logic Script -->
+    <script src="script.js"></script>
+</body>
+</html>
