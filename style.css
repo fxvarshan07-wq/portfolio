@@ -807,6 +807,56 @@ body:hover .cursor-glow {
 }
 
 /* --- Projects Section --- */
+.project-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 3rem;
+}
+
+.filter-btn {
+    background: var(--surface-color);
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    padding: 0.6rem 1.25rem;
+    border-radius: 100px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all var(--transition-fast);
+}
+
+.filter-btn:hover {
+    color: var(--text-primary);
+    border-color: var(--accent-color);
+    transform: translateY(-2px);
+}
+
+.filter-btn.active {
+    background: var(--accent-color);
+    color: #FFFFFF;
+    border-color: var(--accent-color);
+    box-shadow: 0 4px 16px rgba(34, 197, 94, 0.25);
+}
+
+.filter-count {
+    background: rgba(255, 255, 255, 0.2);
+    color: #FFFFFF;
+    padding: 0.1rem 0.5rem;
+    border-radius: 100px;
+    font-size: 0.72rem;
+    font-family: var(--font-code);
+}
+
+.filter-btn:not(.active) .filter-count {
+    background: var(--bg-color);
+    color: var(--text-secondary);
+}
+
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
@@ -821,6 +871,10 @@ body:hover .cursor-glow {
     perspective: 1000px; /* Enable 3D tilt hover */
 }
 
+.project-card.hidden {
+    display: none !important;
+}
+
 .project-image-wrapper {
     width: 100%;
     height: 200px;
@@ -828,6 +882,27 @@ body:hover .cursor-glow {
     border-bottom: 1px solid var(--border-color);
     position: relative;
     background: var(--surface-color);
+}
+
+.project-badge-wrapper {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    z-index: 2;
+}
+
+.project-category-badge {
+    background: rgba(10, 15, 29, 0.75);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: var(--text-primary);
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 0.25rem 0.65rem;
+    border-radius: 100px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
 }
 
 .project-image {
@@ -917,6 +992,12 @@ body:hover .cursor-glow {
 .btn-link svg {
     width: 16px;
     height: 16px;
+}
+
+.projects-cta {
+    margin-top: 3.5rem;
+    display: flex;
+    justify-content: center;
 }
 
 /* --- Education Section --- */
@@ -1088,6 +1169,14 @@ body:hover .cursor-glow {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
 }
 
 .footer-copy {
