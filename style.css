@@ -316,12 +316,21 @@ body:hover .cursor-glow {
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: border-color var(--transition-fast), background var(--transition-fast);
+    transition: border-color var(--transition-fast), background var(--transition-fast), color var(--transition-fast);
 }
 
 .theme-btn:hover {
     border-color: var(--accent-color);
     background: var(--surface-color);
+    color: var(--accent-color);
+}
+
+.theme-btn svg {
+    width: 18px;
+    height: 18px;
+    stroke: currentColor;
+    fill: none;
+    display: block;
 }
 
 .theme-icon-dark, .theme-icon-light {
